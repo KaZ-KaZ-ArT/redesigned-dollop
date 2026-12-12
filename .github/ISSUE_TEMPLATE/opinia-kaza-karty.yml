@@ -1,0 +1,22 @@
+name: Opinia testera — KaZa Karty
+title: "[KaZa Karty] "
+description: Zgłoś opinię o wersji testowej KaZa Karty bez duplikowania wpisów.
+labels: ["opinia"]
+body:
+  - type: markdown
+    attributes:
+      value: "Przed wysłaniem sprawdź istniejące Issues. Jeśli podobny wpis już istnieje, dopisz komentarz tam zamiast tworzyć duplikat."
+  - type: textarea
+    id: niejasne
+    attributes:
+      label: Co było niejasne?
+    validations:
+      required: true
+  - type: textarea
+    id: nie-dzialalo
+    attributes:
+      label: Co nie działało?
+  - type: textarea
+    id: brakuje
+    attributes:
+      label: Czego brakuje albo co zmienić?
